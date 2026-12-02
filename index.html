@@ -1,25 +1,136 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Skincare Product</title>
-  <style>
-    body { font-family: sans-serif; text-align: center; background: #fdf8f5; padding: 30px; color: #333; }
-    .card { max-width: 400px; margin: auto; background: #fff; padding: 20px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
-    img { width: 100%; border-radius: 12px; }
-    h1 { color: #b56576; font-size: 24px; }
-    .price { font-size: 20px; font-weight: bold; color: #2a9d8f; margin: 10px 0; }
-    .btn { display: inline-block; background: #b56576; color: #fff; padding: 12px 24px; text-decoration: none; border-radius: 8px; margin-top: 10px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELORIA | Botanical Skincare</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f8f3ef;color:#34443f;line-height:1.7}
+header{padding:25px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;background:#f8f3ef}
+.logo{font-family:Georgia,serif;font-size:34px;letter-spacing:4px;font-weight:bold}
+.logo small{display:block;font:10px Arial;letter-spacing:5px;text-align:center}
+nav a{color:#34443f;text-decoration:none;margin:8px;font-size:12px;letter-spacing:1px}
+.hero{padding:55px 7%;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.hero img{width:100%;height:440px;object-fit:cover;border-radius:4px}
+.eyebrow{letter-spacing:4px;font-size:11px;color:#8a9a87}
+h1{font-family:Georgia,serif;font-size:55px;line-height:1.15;margin:20px 0}
+p{margin:15px 0;color:#68736c}
+.btn{display:inline-block;background:#526b60;color:white;padding:14px 28px;text-decoration:none;margin-top:18px;letter-spacing:1px;font-size:12px}
+section{padding:65px 8%;text-align:center}
+h2{font:38px Georgia,serif;margin:12px 0 22px}
+.product{background:#eae5dd;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;text-align:left}
+.product img{width:100%;height:390px;object-fit:cover}
+.price{font-size:25px;font-weight:bold;color:#526b60;margin:18px 0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px}
+.feature{padding:25px;background:#fffaf6}
+.feature h3{font:22px Georgia,serif;margin-bottom:10px}
+.steps{max-width:700px;margin:30px auto;text-align:left}
+.steps div{padding:18px;border-bottom:1px solid #ddd}
+.notice{font-size:12px;color:#777}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.gallery img{width:100%;height:300px;object-fit:cover}
+footer{background:#34443f;color:white;text-align:center;padding:35px}
+footer p{color:#eee}
+@media(max-width:700px){
+header{justify-content:center;gap:15px}
+nav{text-align:center}
+.hero,.product{grid-template-columns:1fr}
+.hero{padding-top:25px}
+.hero img{height:300px}
+h1{font-size:42px}
+.features{grid-template-columns:1fr}
+.gallery img{height:200px}
+section{padding:45px 6%}
+}
+</style>
 </head>
 <body>
-  <div class="card">
-    <img src="product1.jpg" alt="صورة المنتج">
-    <h1>اسم منتج العناية بالبشرة</h1>
-    <p>وصف مختصر لفوائد المنتج ومكوناته الطبيعية.</p>
-    <div class="price">350 EGP</div>
-    <a href="https://wa.me/201000000000" class="btn">اطلب الآن عبر واتساب</a>
-  </div>
+
+<header>
+<div class="logo">ELORIA<small>BOTANICAL SKINCARE</small></div>
+<nav>
+<a href="#product">PRODUCT</a>
+<a href="#benefits">BENEFITS</a>
+<a href="#how">HOW TO USE</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<div class="eyebrow">MEET YOUR NEW DAILY ESSENTIAL</div>
+<h1>Fresh skin.<br>Fresh confidence.</h1>
+<p>Discover ELORIA Oil Control Facial Cleansing Gel, a daily cleansing step designed for a fresh and clean skin feel.</p>
+<a class="btn" href="#product">DISCOVER ELORIA</a>
+</div>
+<img src="IMG_6675.jpeg" alt="ELORIA skincare product">
+</div>
+
+<section id="product" class="product">
+<div>
+<div class="eyebrow">THE PRODUCT</div>
+<h2>Oil Control Facial Cleansing Gel</h2>
+<p>Your daily skincare routine starts with a gentle cleansing step. ELORIA helps remove everyday dirt and excess surface oil, leaving your skin feeling clean and refreshed.</p>
+<div class="price">350 EGP</div>
+<a class="btn" href="#contact">ORDER NOW</a>
+</div>
+<img src="IMG_6686.jpeg" alt="ELORIA facial cleanser">
+</section>
+
+<section id="benefits">
+<div class="eyebrow">WHY ELORIA?</div>
+<h2>Your Daily Skin Ritual</h2>
+<div class="features">
+<div class="feature">
+<h3>Oil Control</h3>
+<p>Designed for skin that needs help managing excess surface oil.</p>
+</div>
+<div class="feature">
+<h3>Daily Cleansing</h3>
+<p>Helps wash away dirt and everyday impurities.</p>
+</div>
+<div class="feature">
+<h3>Fresh Feeling</h3>
+<p>Leaves your skin feeling clean and refreshed after washing.</p>
+</div>
+</div>
+</section>
+
+<section id="how" style="background:#eae5dd">
+<div class="eyebrow">YOUR ROUTINE</div>
+<h2>How To Use</h2>
+<div class="steps">
+<div><h3>01 — Wet Your Face</h3><p>Start with clean, lukewarm water.</p></div>
+<div><h3>02 — Apply The Gel</h3><p>Use an appropriate amount and gently massage over your face, avoiding the eyes.</p></div>
+<div><h3>03 — Rinse</h3><p>Rinse thoroughly with water and pat your face dry.</p></div>
+<div><h3>04 — Moisturize</h3><p>Follow with a moisturizer suitable for your skin.</p></div>
+</div>
+<p class="notice">Follow the instructions on the product packaging. Stop use if irritation occurs.</p>
+</section>
+
+<section>
+<div class="eyebrow">A CLOSER LOOK</div>
+<h2>Discover ELORIA</h2>
+<div class="gallery">
+<img src="IMG_6675.jpeg" alt="ELORIA skincare collection">
+<img src="IMG_6686.jpeg" alt="ELORIA product detail">
+</div>
+</section>
+
+<section id="contact">
+<div class="eyebrow">YOUR SKINCARE JOURNEY STARTS HERE</div>
+<h2>Choose ELORIA</h2>
+<p>Make cleansing a simple part of your everyday routine.</p>
+<p>Contact us to place your order.</p>
+</section>
+
+<footer>
+<div class="logo">ELORIA</div>
+<p>BOTANICAL SKINCARE</p>
+<p>Cleanse. Refresh. Repeat.</p>
+<p>©️ 2026 ELORIA. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
